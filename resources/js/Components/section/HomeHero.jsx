@@ -8,12 +8,12 @@ import Container from '../ui/Container';
 
 export default function HomeHero() {
     return (
-        <section className="relative flex h-screen min-h-[700px] items-center overflow-hidden bg-ais-forest text-white">
+        <section className="relative flex min-h-screen items-center overflow-hidden bg-ais-forest text-white">
             <div className="absolute inset-0 bg-ais-grid bg-[size:54px_54px] opacity-10" />
             <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-ais-leaf/20 blur-3xl" />
             <div className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-ais-earth/20 blur-3xl" />
 
-            <Container className="relative grid gap-8 pb-8 pt-24 lg:grid-cols-[1.2fr_0.8fr] lg:items-center lg:pt-28">
+            <Container className="relative grid gap-8 pb-20 pt-28 lg:grid-cols-[1.2fr_0.8fr] lg:items-center lg:pt-32">
                 <div className="max-w-3xl">
                     <Badge variant="dark" className="bg-white/10 text-white ring-1 ring-white/10">
                         PT Agri Indo Sejahtera

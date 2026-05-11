@@ -1,0 +1,1 @@
+import{t as e}from"./app-SbkTrwuj.js";import{t}from"./Card-DfLR7d8v.js";var n=e();function r({title:e,description:r}){return(0,n.jsxs)(t,{className:`text-center`,children:[(0,n.jsx)(`h3`,{className:`text-xl font-semibold text-ais-forest`,children:e}),(0,n.jsx)(`p`,{className:`mt-3 text-sm leading-7 text-ais-ink/75 sm:text-base`,children:r})]})}export{r as t};

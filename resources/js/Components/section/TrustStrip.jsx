@@ -2,7 +2,7 @@ import Container from '../ui/Container';
 
 export default function TrustStrip({ items }) {
     return (
-        <section className="-mt-6 relative z-10">
+        <section className="relative z-10">
             <Container>
                 <div className="section-surface px-6 py-5">
                     <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">

@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-ais-cream font-sans text-ais-ink antialiased;
+        background-image:
+            radial-gradient(circle at top left, rgba(125, 155, 95, 0.12), transparent 28%),
+            radial-gradient(circle at bottom right, rgba(244, 234, 210, 0.85), transparent 32%);
+    }
+
+    ::selection {
+        @apply bg-ais-leaf text-white;
+    }
+}
+
+@layer components {
+    .section-surface {
+        @apply rounded-[2rem] border border-ais-forest/10 bg-white/80 shadow-card backdrop-blur;
+    }
+
+    .section-muted {
+        @apply rounded-[2rem] border border-ais-forest/10 bg-ais-wheat/60;
+    }
+
+    .grain-outline {
+        @apply border border-dashed border-ais-earth/25;
+    }
+}
